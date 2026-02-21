@@ -28,7 +28,7 @@ module.exports = router;
 ```
 
 ## Adding new Application Permissions (Resources)
-The `ssoSyncGuardMiddleware` protects your application's capability list from unauthorized access. To update what your application exposes to the central Empire Portal, edit `src/routes/ssoSync.routes.js`:
+The `ssoSyncGuardMiddleware` protects your application's capability list from unauthorized access. To update what your application exposes to the central BigSo Portal, edit `src/routes/ssoSync.routes.js`:
 
 ```javascript
 const APP_RESOURCES = [
