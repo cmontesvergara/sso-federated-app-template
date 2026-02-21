@@ -1,0 +1,11 @@
+{
+    "name": "SSO Federated App Template",
+    "description": "Backend application that federates authentication with the central BigSo SSO system.",
+    "project": "sso-federated-app-template",
+    "ownerTeam": "core-team",
+    "techLead": "lead@bigso.co",
+    "supportChannel": "#core-team",
+    "lifecycle": "active",
+    "version": "1.0.0",
+    "lastReviewed": "2026-02-21"
+}
