@@ -1,0 +1,14 @@
+const dotenv = require("dotenv");
+const path = require("path");
+
+// Load .env
+dotenv.config({ path: path.join(__dirname, "../../.env") });
+
+module.exports = {
+    PORT: process.env.PORT || 4300,
+    SSO_BACKEND_URL: process.env.SSO_BACKEND_URL || "http://localhost:3000",
+    FRONTEND_URL: process.env.FRONTEND_URL || "http://localhost:4200",
+    APP_ID: process.env.APP_ID || "admin",
+    COOKIE_NAME: process.env.COOKIE_NAME || "empire_sso_session",
+    NODE_ENV: process.env.NODE_ENV || "development",
+};
